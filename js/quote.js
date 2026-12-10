@@ -1,0 +1,1 @@
+const f=document.querySelector('#quoteForm'),r=document.querySelector('#quoteResult');f.addEventListener('submit',e=>{e.preventDefault();const p=(12+Number(weight.value)*1.35+Number(distance.value)*.075+Number(packageType.value))*Number(service.value);r.innerHTML=`<h2>$${p.toFixed(2)}</h2><p>${origin.value} to ${destination.value}</p><p>Planning estimate only.</p>`});
