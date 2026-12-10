@@ -1,0 +1,51 @@
+# Falcon Express Delivery
+# GitHub Pages configuration
+
+title: "Falcon Express Delivery"
+description: "Fast, secure, and trackable delivery services."
+author: "Falcon Express Delivery"
+
+lang: "en-US"
+timezone: "America/New_York"
+encoding: "utf-8"
+
+# GitHub Pages project-site address
+url: "https://richardclint003-code.github.io"
+baseurl: "/falcon-express-delivery"
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+strict_front_matter: false
+
+# Supported GitHub Pages plugins
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Files excluded from the generated website
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - package.json
+  - package-lock.json
+
+# Sass settings
+sass:
+  style: compressed
+
+# Business information
+business:
+  name: "Falcon Express Delivery"
+  tagline: "Delivery at falcon speed."
+  service_area: "Local, nationwide, and international"
+  tracking_prefix: "FEX"
+
+# Social profile
+social:
+  name: "Falcon Express Delivery"
+  links:
+    - "https://github.com/richardclint003-code/falcon-express-delivery"
